@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+python-multipart>=0.0.9   # file uploads
+mne>=1.6                  # EDF/BDF reading + PhysioNet download

@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest
+httpx
+requests
+edfio          # lets the tests write EDF files
+# brainflow    # optional: real boards (OpenBCI etc.) via scripts/brainflow_adapter.py

@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest
+httpx        # needed by FastAPI's TestClient
+requests     # simulate_device.py
+mne          # import_edf.py (public datasets)
